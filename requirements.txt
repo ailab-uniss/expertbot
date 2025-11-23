@@ -1,0 +1,34 @@
+# ExpertBot — Python dependencies
+# ================================
+
+# Web framework
+fastapi>=0.109,<1
+uvicorn[standard]>=0.27,<1
+websockets>=12.0,<14
+
+# Database
+sqlalchemy>=2.0,<3
+
+# AI / RAG pipeline
+openai>=1.12,<2
+langchain>=0.1,<1
+langchain-openai>=0.0.5,<1
+langchain-community>=0.0.10,<1
+faiss-cpu>=1.7,<2
+
+# PDF loading
+pypdf>=3.0,<5
+
+# Authentication
+firebase-admin>=6.0,<7
+
+# Text-to-Speech (Google Cloud — optional, install if TTS_PROVIDER=google)
+# google-cloud-texttospeech>=2.16,<3
+
+# Configuration
+python-dotenv>=1.0,<2
+pydantic>=2.5,<3
+pydantic-settings>=2.1,<3
+
+# HTTP
+httpx>=0.26,<1

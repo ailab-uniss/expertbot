@@ -1,0 +1,8 @@
+# ExpertBot
+.env
+*.db
+__pycache__/
+.venv/
+faiss_index/
+*.pyc
+.DS_Store
